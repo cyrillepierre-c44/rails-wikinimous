@@ -1,0 +1,12 @@
+<div>
+  <h1><%= @article.title %></h1>
+  <%= link_to "Edit an article", edit_article_path %>
+</div>
+<p><%= @article.content %></p>
+<p></p>
+<%= link_to "Return to list", articles_path %>
+<p></p>
+<%= link_to "Delete",
+  article_path(@article),
+  data: {turbo_method: :delete, turbo_confirm: "Are you sure?"}
+%>
